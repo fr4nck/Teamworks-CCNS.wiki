@@ -14,6 +14,7 @@ Le publipostage peut être utilisé notamment depuis :
 
 Les parcours historiques utilisent principalement :
 
+- Léditeur interne ;
 - Microsoft Word ;
 - LibreOffice Writer.
 
